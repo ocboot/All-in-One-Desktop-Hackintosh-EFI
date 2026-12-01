@@ -1,10 +1,10 @@
 {
-  "repo": "-Desktop-Hackintosh-EFI",
+  "repo": "All-in-One-Desktop-Hackintosh-EFI",
   "org": "ocboot",
   "platform": "Intel",
   "device_type": "Desktop",
-  "display_name": " Desktop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for  Desktop (3 models) — https://ocboot.com",
+  "display_name": "All in One Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for All in One Desktop (3 models) — https://ocboot.com",
   "topics": [
     "hackintosh",
     "opencore",
@@ -13,7 +13,10 @@
     "macos",
     "ocboot",
     "desktop",
-    "intel"
+    "intel",
+    "all",
+    "in",
+    "one"
   ],
   "models": [
     {
