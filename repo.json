@@ -1,0 +1,41 @@
+{
+  "repo": "-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": " Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for  Desktop (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/一体机/ASUS Vivo AIO 22 V222UA V241IC-R",
+      "slug": "asus-vivo-aio-22-v222ua-efi",
+      "title_en": "ASUS Vivo AIO 22 V222UA",
+      "folder": "ASUS-Vivo-AIO-22-V222UA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/一体机/Lenovo ideacentre AIO 520C 24IWL",
+      "slug": "lenovo-ideacentre-aio-520c-24iwl-efi",
+      "title_en": "Lenovo ideacentre AIO 520C-24IWL",
+      "folder": "Lenovo-ideacentre-AIO-520C-24IWL",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/一体机/Lenovo Yangtian S5250-31",
+      "slug": "lenovo-yangtian-s5250-31-efi",
+      "title_en": "Lenovo Yangtian S5250-31",
+      "folder": "Lenovo-Yangtian-S5250-31",
+      "version": "1.0.8"
+    }
+  ]
+}
