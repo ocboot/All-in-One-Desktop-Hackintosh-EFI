@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **ASUS Vivo AIO 22 V222UA** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/ASUS-Vivo-AIO-22-V222UA-EFI.7z) · [Details](https://ocboot.com/asus-vivo-aio-22-v222ua-efi/)
-- **Lenovo ideacentre AIO 520C-24IWL** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-ideacentre-AIO-520C-24IWL-EFI.7z) · [Details](https://ocboot.com/lenovo-ideacentre-aio-520c-24iwl-efi/)
-- **Lenovo Yangtian S5250-31** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S5250-31-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-s5250-31-efi/)
+- **ASUS Vivo AIO 22 V222UA** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/ASUS-Vivo-AIO-22-V222UA-EFI.7z) · [Details](https://ocboot.com/asus-vivo-aio-22-v222ua-hackintosh-efi/)
+- **Lenovo ideacentre AIO 520C-24IWL** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-ideacentre-AIO-520C-24IWL-EFI.7z) · [Details](https://ocboot.com/lenovo-ideacentre-aio-520c-24iwl-hackintosh-efi/)
+- **Lenovo Yangtian S5250-31** — [EFI Download](https://github.com/ocboot/All-in-One-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S5250-31-EFI.7z) · [Details](https://ocboot.com/lenovo-yangtian-s5250-31-hackintosh-efi/)
 
 ## Installation Guide
 
